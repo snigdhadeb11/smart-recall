@@ -14,7 +14,7 @@ A group moves a deadline. Which message confirms it? Find a relevant message in 
 
 TypeScript search and parsing, native browser modules and responsive CSS. The app scans tokens locally and supports exact quoted phrases. Matched messages can be sorted by relevance or newest within each chat. Input order must be chronological. Status hints use simple rules and can be wrong. No LLM, server-side chat processing or account integration.
 
-Use Node 24 to run `node build.mjs` and `node --test tests/*.mjs`. The build strips TypeScript syntax and writes the browser module. It does not type-check. Commit the generated engine.js alongside source changes. Run `python3 -m http.server 8000` and visit http://localhost:8000. GitHub Pages serves main at the repository root.
+Use Node 24 to run `node build.mjs` and `node --test tests/*.mjs`. The build strips TypeScript syntax and writes the browser module. It does not type-check. Commit the generated engine.js alongside source changes. 
 
 ## Privacy
 
