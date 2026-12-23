@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang=en>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>Smart Recall · Search your chat history</title>
+<meta name="description" content="Trace changing plans in WhatsApp text exports. Try four fictional conversations or search a file in your browser.">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; object-src 'none'">
+<link rel="stylesheet" href="styles.css">
+<div id=shade hidden onclick="drawer(false)">
+</div>
+<aside>
+</aside>
+<main>
+<header>
+</header>
+<article>
+</article>
+</main>
+<dialog id="help">
+<button onclick="this.parentNode.close()">Close</button>
+<h2>Search your chats</h2>
+<p>Paste messages or choose a WhatsApp text export. Keep them in chronological order. Search by name, keyword or date. Put a phrase in straight double quotes to match it exactly. Sample cards open the full conversation, newest first. After importing, the default search excludes sample chats. Type “latest” to browse.</p>
+<p>Results show matching messages and nearby context. Status labels use wording clues and can be wrong. Verify decisions in the thread.</p>
+<p>Chats, bookmarks and history stay in memory in this tab until refresh. Independent prototype. No WhatsApp affiliation, live sync or AI service.</p>
+</dialog>
+<dialog id="imp">
+<button onclick="imp.close()">Close</button>
+<h2>Import chat</h2>
+<p>Choose a .txt export without media or paste messages below. Each plain line is a message. Use only chats you have permission to process.</p>
+<input type=file id=file accept=".txt,text/plain">
+<textarea spellcheck=false autocomplete=off aria-label="Paste messages" id=paste rows=7 placeholder="Paste messages here">
+</textarea>
+<div id=error role=alert>
+</div>
+<button class="green" style="border-radius:14px" onclick="add()">Load chat</button>
+<button onclick="example()">Try example</button>
+</dialog>
+<script type="module" src="app.js">
+</script>
+</html>
